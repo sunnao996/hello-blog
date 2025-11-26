@@ -1,12 +1,12 @@
 ---
-title: "Unique tags validation"
+title: "标签唯一性验证"
 publishDate: "30 January 2023"
-description: "This post is used for validating if duplicate tags are removed, regardless of the string case"
-tags: ["blog", "blog", "Blog", "test", "bloG", "Test", "BLOG"]
+description: "这篇文章用于验证是否删除了重复的标签,无论字符串大小写如何"
+tags: ["博客", "博客", "博客", "测试", "博客", "测试", "博客"]
 ---
 
-## This post is to test zod transform
+## 此文章用于测试 Zod 转换
 
-If you open the file `src/content/post/unique-tags.md`, the tags array has a number of duplicate blog strings of various cases.
+如果你打开文件 `src/content/post/unique-tags.md`,标签数组中有许多不同大小写的重复博客字符串。
 
-These are removed as part of the removeDupsAndLowercase function found in `src/content/config.ts`.
+这些重复项作为 `src/content/config.ts` 中的 removeDupsAndLowercase 函数的一部分被删除。

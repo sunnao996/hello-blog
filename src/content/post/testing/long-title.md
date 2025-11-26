@@ -1,8 +1,8 @@
 ---
-title: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Id"
-description: "This post is purely for testing if the css is correct for the title on the page"
+title: "这是一个非常长的标题用于测试页面标题的 CSS 样式是否正确"
+description: "这篇文章纯粹用于测试页面标题的 CSS 是否正确"
 publishDate: "01 Feb 2023"
-tags: ["test"]
+tags: ["测试"]
 ---
 
-## Testing the title tag
+## 测试标题标签
